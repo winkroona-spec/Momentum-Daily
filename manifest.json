@@ -1,0 +1,18 @@
+{
+  "name": "Momentum Daily",
+  "short_name": "Momentum",
+  "description": "Offline fitness, calorie, and task tracker.",
+  "start_url": "momentum_daily_v1.2.html",
+  "display": "standalone",
+  "background_color": "#12110f",
+  "theme_color": "#12110f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2964/2964514.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
